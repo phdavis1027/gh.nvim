@@ -728,7 +728,7 @@ function M.resolve_thread(thread_id)
       "-F",
       string.format('thread_id="%s"', thread_id),
       "-f",
-      string.format("query='%s'", graphql.resolve_thread)
+      string.format("query=%s", graphql.resolve_thread)
     }
     local resp = gh_exec(cmd)
     if resp == nil then
@@ -744,7 +744,7 @@ function M.unresolve_thread(thread_id)
       "-F",
       string.format('thread_id="%s"', thread_id),
       "-f",
-      string.format("query='%s'", graphql.unresolve_thread)
+      string.format("query=%s", graphql.unresolve_thread)
     }
     local resp = gh_exec(cmd)
     if resp == nil then
